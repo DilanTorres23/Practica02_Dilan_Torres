@@ -1,0 +1,12 @@
+data/estudiantes.csv
+mlruns/
+mlartifacts/
+mlflow.db
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+envMlflow/
+.env
